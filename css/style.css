@@ -1,0 +1,22 @@
+/* {
+    background-color: aquamarine;
+} */
+
+body{
+    background:linear-gradient(#090979,#4FE359,#00D4FF);
+}
+
+#outer{
+    height: 400px;
+    width: 100%;
+    border: 2px solid red;
+    display: flex;
+    justify-content: space-between;
+}
+.card{
+    height: 400px;
+    width: 30%;
+    background:linear-gradient(to right,#2A7B9B,#57C785,#EDDD53); 
+    text-align: center;  
+    color: white;
+}
